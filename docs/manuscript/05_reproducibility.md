@@ -48,8 +48,11 @@ evidence registry validates strict numeric claims and figure references against 
 `docs/claims.md` summarizes the claim-to-evidence map. Software and provenance practice follows
 citation and FAIR-data guidance [@smith2016software; @wilkinson2016fair].
 
-This is an unreleased research preprint: no DOI is assigned, no release or deposit is claimed, and
-no peer review is implied. The historical pilot receipt in `verification.json` records the pilot
+This is a public research preprint: the version DOI is
+[10.5281/zenodo.25579823](https://doi.org/10.5281/zenodo.25579823), the concept DOI is
+[10.5281/zenodo.25579822](https://doi.org/10.5281/zenodo.25579822), the source release is
+[v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-auctions/releases/tag/v2026.12.23),
+and no peer review is implied. The historical pilot receipt in `verification.json` records the pilot
 state before publication preparation; the current receipt is regenerated from the same committed
 evidence and code during the manuscript build. All findings remain bounded by the synthetic
 small-instance, truthful-query protocol and limitations in `docs/review.md`.
