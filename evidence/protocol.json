@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-22",
+  "instance_space": {
+    "bidders": 2,
+    "cells_per_instance": 14,
+    "families": [
+      "additive",
+      "complements",
+      "substitutes"
+    ],
+    "generator": "generator.py seeded random; bidder item bases 10..40; complements pair bonus 0..20 plus triple 0..15; substitutes pair penalty 0..2 preserving monotonicity",
+    "goods": 3,
+    "instances_per_family": 64,
+    "nonempty_bundles_per_bidder": 7,
+    "seed_base": {
+      "additive": 1000,
+      "complements": 2000,
+      "substitutes": 3000
+    },
+    "unseen_family_note": "Selector prior is additive Bayesian linear; complements and substitutes are out-of-model valuation families evaluated without tuning."
+  },
+  "limitations": [
+    "Only three goods/two bidders and synthetic seeded generators; not empirical auctions.",
+    "Truthful responses only; no strategic bidding or incentive compatibility claim.",
+    "Policy surrogate assumes additive item values; complements/substitutes are misspecified stress families.",
+    "Full valuations are locally regenerable from pinned seeds; sealed boundary is an interface control, not a blind custodian."
+  ],
+  "oracle": {
+    "definition": "Enumerate the 8 splits of the 3 goods between the two bidders; maximize v1(S)+v2(G\\S); tie-break smaller split bitmask.",
+    "independent_check": "27 assignments of each good to bidder 1, bidder 2 or unallocated; must match optimal welfare."
+  },
+  "policy_models": {
+    "observation_sd": 12.0,
+    "policies": [
+      "random",
+      "uncertainty",
+      "regret"
+    ],
+    "prior_item_sd": 60.0,
+    "random": "uniform over unrevealed (bidder, bundle) cells",
+    "regret": "maximum one-step worst-case welfare regret of the current posterior-mean allocation under bundle perturbation by +/- 1.96 posterior predictive sd",
+    "regret_sd_multiplier": 1.96,
+    "truthful_query": "Each query reveals the sealed true valuation of one unrevealed (bidder, bundle) cell.",
+    "uncertainty": "maximum posterior predictive standard deviation of bundle value under additive Bayesian linear surrogate"
+  },
+  "release_boundary": "Local exploratory truthful-query pilot only. No remote writes, publication, merge or deposit. Strategic responses and incentive claims remain deferred.",
+  "schema": "auction-elicitation-protocol/v1",
+  "scoring": {
+    "fixed_budgets": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "query_budget": 14,
+    "tie_break": "smaller split bitmask",
+    "tolerance": "max(1.0 unit, 0.02 * oracle welfare)",
+    "welfare_gap": "oracle welfare minus true welfare of the allocation chosen from posterior means (regret, >= 0)"
+  },
+  "sealed_boundary": "Policies receive PartialView only; full valuations and oracle live in generator/evaluator. Evidence stores query cells and partial sample traces, not full valuation tables.",
+  "study": "Deferred Study 23: Auctions and preference discovery"
+}

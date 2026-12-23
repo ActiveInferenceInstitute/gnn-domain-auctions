@@ -1,0 +1,41 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "design.png",
+      "caption": "Design at a glance: three goods, two bidders and seven bundles per bidder; 64 seeded instances in each of additive, complements and substitutes families; exact 8-split oracle cross-checked against 27 assignments; and three truthful-query policies under a shared query budget.",
+      "label": "fig:design",
+      "metadata": {
+        "alt_text": "Design at a glance: three goods, two bidders and seven bundles per bidder; 64 seeded instances in each of additive, complements and substitutes families; exact 8-split oracle cross-checked against 27 assignments; and three truthful-query policies under a shared query budget."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "results.png",
+      "caption": "Welfare gap at four truthful bundle queries for random, uncertainty-directed and regret-directed elicitation across additive, complements and substitutes families; apart from the complements regret trade-off, value-directed policies reduce gap versus random.",
+      "label": "fig:results",
+      "metadata": {
+        "alt_text": "Welfare gap at four truthful bundle queries for random, uncertainty-directed and regret-directed elicitation across additive, complements and substitutes families; apart from the complements regret trade-off, value-directed policies reduce gap versus random."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "sensitivity.png",
+      "caption": "Mean welfare gap across query budgets 0 to 14 for each valuation family and policy; uncertainty-directed elicitation reaches near-zero gap earlier in complements and additive families, while all policies converge to exact revelation at full budget.",
+      "label": "fig:sensitivity",
+      "metadata": {
+        "alt_text": "Mean welfare gap across query budgets 0 to 14 for each valuation family and policy; uncertainty-directed elicitation reaches near-zero gap earlier in complements and additive families, while all policies converge to exact revelation at full budget."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "checks.png",
+      "caption": "Oracle and gate verification: all 192 instances match the independent 27-assignment oracle, every policy reaches exact split at full revelation, and query paths contain no duplicates.",
+      "label": "fig:checks",
+      "metadata": {
+        "alt_text": "Oracle and gate verification: all 192 instances match the independent 27-assignment oracle, every policy reaches exact split at full revelation, and query paths contain no duplicates."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "commitment": "5aa68491acbbd4dc5ba7dae890784c1fc9e8465ad8adf633e08f4191d782e807",
+  "family": "complements",
+  "instance": "complements-00",
+  "note": "Only revealed query responses for the first four queries are shown; full valuation tables remain sealed.",
+  "policies": {
+    "random": {
+      "oracle_split": 0,
+      "oracle_welfare": 130,
+      "partial_bid_history": [
+        {
+          "bidder": 1,
+          "mask": 3,
+          "query_number": 1,
+          "value": 50
+        },
+        {
+          "bidder": 1,
+          "mask": 2,
+          "query_number": 2,
+          "value": 11
+        },
+        {
+          "bidder": 2,
+          "mask": 1,
+          "query_number": 3,
+          "value": 34
+        },
+        {
+          "bidder": 1,
+          "mask": 1,
+          "query_number": 4,
+          "value": 24
+        }
+      ],
+      "queries_to_exact": 0,
+      "queries_to_tolerance": 0
+    },
+    "regret": {
+      "oracle_split": 0,
+      "oracle_welfare": 130,
+      "partial_bid_history": [
+        {
+          "bidder": 1,
+          "mask": 7,
+          "query_number": 1,
+          "value": 107
+        },
+        {
+          "bidder": 2,
+          "mask": 7,
+          "query_number": 2,
+          "value": 130
+        },
+        {
+          "bidder": 2,
+          "mask": 3,
+          "query_number": 3,
+          "value": 74
+        },
+        {
+          "bidder": 1,
+          "mask": 1,
+          "query_number": 4,
+          "value": 24
+        }
+      ],
+      "queries_to_exact": 0,
+      "queries_to_tolerance": 0
+    },
+    "uncertainty": {
+      "oracle_split": 0,
+      "oracle_welfare": 130,
+      "partial_bid_history": [
+        {
+          "bidder": 1,
+          "mask": 7,
+          "query_number": 1,
+          "value": 107
+        },
+        {
+          "bidder": 2,
+          "mask": 7,
+          "query_number": 2,
+          "value": 130
+        },
+        {
+          "bidder": 1,
+          "mask": 3,
+          "query_number": 3,
+          "value": 50
+        },
+        {
+          "bidder": 2,
+          "mask": 3,
+          "query_number": 4,
+          "value": 74
+        }
+      ],
+      "queries_to_exact": 0,
+      "queries_to_tolerance": 0
+    }
+  },
+  "schema": "auction-partial-bid-trace/v1",
+  "seed": 2000
+}

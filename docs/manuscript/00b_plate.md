@@ -1,0 +1,3 @@
+# Welfare gap at four queries
+
+![Welfare gap at four truthful bundle queries for random, uncertainty-directed and regret-directed elicitation across additive, complements and substitutes families; apart from the complements regret trade-off, value-directed policies reduce gap versus random.](figures/results.png){#fig:results width=100% fig-alt="Welfare gap at four truthful bundle queries for random, uncertainty-directed and regret-directed elicitation across additive, complements and substitutes families; apart from the complements regret trade-off, value-directed policies reduce gap versus random."}
