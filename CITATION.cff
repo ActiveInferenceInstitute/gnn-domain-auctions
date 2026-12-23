@@ -9,7 +9,7 @@ authors:
     orcid: https://orcid.org/0000-0001-6232-9096
 version: "2026.12.23"
 license: Apache-2.0
-repository-code: https://github.com/ActiveInferenceInstitute/gnn-deferred-23-auctions
+repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-auctions
 abstract: >-
   A truthful-query combinatorial-auction elicitation pilot comparing random, uncertainty-directed and regret-directed
   bundle queries against an exact oracle across additive, complements and substitutes valuation families.

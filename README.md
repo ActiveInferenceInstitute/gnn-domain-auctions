@@ -35,8 +35,8 @@ PYTHON=python3.15 sh run.sh paper   # requires TEMPLATE_ROOT pinned Template che
 ```
 
 `sh run.sh check` runs the 24 pilot tests plus publication checks. `sh run.sh verify` replays all
-six evidence files byte-for-byte. The tracked artifacts are `paper/gnn-deferred-23-auctions.pdf`,
-`paper/gnn-deferred-23-auctions.html` and `paper/receipt.json`.
+six evidence files byte-for-byte. The tracked artifacts are `paper/gnn-domain-auctions.pdf`,
+`paper/gnn-domain-auctions.html` and `paper/receipt.json`.
 
 ## Scope and boundary
 

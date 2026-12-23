@@ -62,7 +62,7 @@
     "truthful_query_boundary": true
   },
   "id": "23",
-  "name": "gnn-deferred-23-auctions",
+  "name": "gnn-domain-auctions",
   "promotion_gate": {
     "local_independent_oracle_cross_check": true,
     "local_matched_query_baselines": true,
