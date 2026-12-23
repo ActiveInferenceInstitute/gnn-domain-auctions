@@ -1,6 +1,12 @@
 # Auctions and preference discovery: how many bundle valuations must a market ask for?
 
-**Status: unreleased research preprint; no DOI assigned.** Publication-ready manuscript for Deferred
+[Read the paper](paper/gnn-domain-auctions.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-auctions/tree/v2026.12.23)
+
+Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
+
+**Preprint** · [DOI 10.5281/zenodo.25579823](https://doi.org/10.5281/zenodo.25579823) · [Concept DOI 10.5281/zenodo.25579822](https://doi.org/10.5281/zenodo.25579822) · [Zenodo record 25579823](https://zenodo.org/records/25579823) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-auctions/releases/tag/v2026.12.23) · [Offline HTML](paper/gnn-domain-auctions.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-auctions/tree/main)
+
+**Status: published research preprint; DOI [10.5281/zenodo.25579823](https://doi.org/10.5281/zenodo.25579823) · Source release [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-auctions/tree/v2026.12.23).** Publication-ready manuscript for Deferred
 Study 23 of the Active Inference Institute GNN program, with the verified pilot code, evidence,
 tests, local receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
 

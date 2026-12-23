@@ -1,21 +1,39 @@
 cff-version: 1.2.0
-title: "Auctions and preference discovery: how many bundle valuations must a market ask for?"
-message: "Preprint manuscript; unreleased, no DOI assigned."
-type: preprint
+message: "Cite the DOI below for the preprint. Cite the exact software version for computational reuse."
+title: "gnn-domain-auctions — Auctions and preference discovery: how many bundle valuations must a market ask for?"
+type: software
 authors:
-  - family-names: Friedman
-    given-names: Daniel Ari
-    affiliation: Active Inference Institute
-    orcid: https://orcid.org/0000-0001-6232-9096
-version: "2026.12.23"
+  - name: Active Inference Institute
 license: Apache-2.0
-repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-auctions
+version: "2026.12.23"
 abstract: >-
-  A truthful-query combinatorial-auction elicitation pilot comparing random, uncertainty-directed and regret-directed
-  bundle queries against an exact oracle across additive, complements and substitutes valuation families.
+  A truthful-query combinatorial-auction elicitation pilot comparing random, uncertainty-directed
+  and regret-directed bundle queries against an exact oracle across additive, complements and
+  substitutes valuation families.
+repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-auctions
+date-released: "2026-12-23"
 keywords:
-  - combinatorial auctions
-  - preference elicitation
-  - value of information
-  - exact oracle
-  - reproducibility
+  - "combinatorial auctions"
+  - "preference elicitation"
+  - "value of information"
+  - "exact oracle"
+  - "reproducibility"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25579823
+    description: "Version DOI for v2026.12.23"
+  - type: doi
+    value: 10.5281/zenodo.25579822
+    description: "Concept DOI for the preprint series"
+preferred-citation:
+  type: unpublished
+  title: "Auctions and preference discovery: how many bundle valuations must a market ask for?"
+  authors:
+    - family-names: Friedman
+      given-names: Daniel Ari
+      affiliation: Active Inference Institute
+      orcid: https://orcid.org/0000-0001-6232-9096
+  doi: 10.5281/zenodo.25579823
+  year: 2026
+  version: "2026.12.23"
+  url: https://doi.org/10.5281/zenodo.25579823
