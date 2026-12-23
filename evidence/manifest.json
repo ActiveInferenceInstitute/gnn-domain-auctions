@@ -1,0 +1,38 @@
+{
+  "code_files": {
+    "__init__.py": "ec07b9fcd1540b37696947e6ff51f91cfb4c58075c13a9f3e60db64b2fc7292a",
+    "bayes.py": "0a4bac1523e2a821ffb0ef7ddc724de8b437f1efcd7974f4a46023ddf9313292",
+    "config.py": "4bd19dead64e304de04ddd5c9dc073dbb8a7a1e32ce38ec8281e566dd48e66c2",
+    "generator.py": "3b69fd596b1208c543f16ed3ca4f4173ab4cae72083484c2739d214c96f0d444",
+    "policies.py": "4212e13c63a4f9dfd54ddf62d79c4f63d5942f0064b39a2602663ff519d70a68",
+    "study.py": "09d778350b241d012addac00eb634aa5a0f706f3a271f004c31cecadd7f0febd"
+  },
+  "created_by": "auction_study.study",
+  "evidence_files": {
+    "analysis.json": {
+      "bytes": 25052,
+      "sha256": "3a36c34e277af11b1bc721c88dd46c3407c85eee2e32cabc4843c03d85f06537"
+    },
+    "instance-results.json": {
+      "bytes": 768781,
+      "sha256": "d76aadd3ec18435777413dc9324c0ab301ee5b8c9d5b77a29da1e5bdc7028e25"
+    },
+    "oracle-checks.json": {
+      "bytes": 60413,
+      "sha256": "d2406815fd54de926f1d3413da09cbf8fa67e991a9ee4355d9a76b407a914863"
+    },
+    "protocol.json": {
+      "bytes": 2947,
+      "sha256": "8b88efa42f9c547897b4ff6357a8257cd42fae9684d37c23d7193b78446aded3"
+    },
+    "report.md": {
+      "bytes": 4862,
+      "sha256": "3636cfd33df1e488cbd2c3beeabe7b51cc16ec401ada9d5fba575b10a4253cc8"
+    },
+    "sample-trace.json": {
+      "bytes": 2276,
+      "sha256": "9d322b2ef035b6da8a23e5f897df9276994c957a6a0a598a3080030c71010ecb"
+    }
+  },
+  "schema": "auction-elicitation-manifest/v1"
+}

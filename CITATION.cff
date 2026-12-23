@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Auctions and preference discovery: how many bundle valuations must a market ask for?"
+message: "Preprint manuscript; unreleased, no DOI assigned."
+type: preprint
+authors:
+  - family-names: Friedman
+    given-names: Daniel Ari
+    affiliation: Active Inference Institute
+    orcid: https://orcid.org/0000-0001-6232-9096
+version: "2026.12.23"
+license: Apache-2.0
+repository-code: https://github.com/ActiveInferenceInstitute/gnn-deferred-23-auctions
+abstract: >-
+  A truthful-query combinatorial-auction elicitation pilot comparing random, uncertainty-directed and regret-directed
+  bundle queries against an exact oracle across additive, complements and substitutes valuation families.
+keywords:
+  - combinatorial auctions
+  - preference elicitation
+  - value of information
+  - exact oracle
+  - reproducibility

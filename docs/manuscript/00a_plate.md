@@ -1,0 +1,3 @@
+# Design at a glance
+
+![Design at a glance: three goods, two bidders and seven bundles per bidder; 64 seeded instances in each of additive, complements and substitutes families; exact 8-split oracle cross-checked against 27 assignments; and three truthful-query policies under a shared query budget.](figures/design.png){#fig:design width=100% fig-alt="Design at a glance: three goods, two bidders and seven bundles per bidder; 64 seeded instances in each of additive, complements and substitutes families; exact 8-split oracle cross-checked against 27 assignments; and three truthful-query policies under a shared query budget."}

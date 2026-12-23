@@ -1,0 +1,33 @@
+paper:
+  title: "Auctions and preference discovery: how many bundle valuations must a market ask for?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Three indivisible goods, two bidders and seven nonempty bundles per bidder define an exact-oracle truthful-query auction pilot across additive, complements and substitutes valuation families (64 instances per family, 192 total). At four truthful bundle queries, uncertainty-directed elicitation reduces mean welfare gap versus random in every family (additive 2.016 vs 7.781; complements 7.266 vs 21.750; substitutes 4.578 vs 8.328). Under complements, one-step regret is worse than uncertainty at four queries (14.312 vs 7.266). All 192 instances match an independent 27-assignment oracle and full revelation recovers the exact split. Truthful queries only; no incentive claim."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false
