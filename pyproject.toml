@@ -1,5 +1,5 @@
 [project]
-name = "gnn-deferred-23-auctions"
+name = "gnn-domain-auctions"
 description = "Auctions and preference discovery: truthful bundle-query elicitation against an exact combinatorial-auction oracle"
 version = "2026.12.23"
 requires-python = ">=3.14"
