@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.auctions-preference-discovery-bundle-valuations",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.auctions-preference-discovery-bundle-valuations"
+  },
   "alt": "Graphical abstract. Three indivisible goods, two bidders and seven nonempty bundles per bidder define an exact-oracle truthful-query auction pilot across additive, complements and substitutes valuation families (64 instances per family, 192 total). At four truthful bundle queries, uncertainty-directed elicitation reduces mean welfare gap versus random in every family (additive 2.016 vs 7.781; complements 7.266 vs 21.750; substitutes 4.578 vs 8.328). Under complements, one-step regret is worse than uncertainty at four queries (14.312 vs 7.266). All 192 instances match an independent 27-assignment oracle and full revelation recovers the exact split. Truthful queries only; no incentive claim.",
   "category": "Market design",
   "components": {
