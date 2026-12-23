@@ -1,4 +1,4 @@
-"""Reproducible exploratory pilot for Deferred Study 23 (auctions).
+"""Reproducible exploratory pilot for GNN Research Study 23 (auctions).
 
 Run from the study directory:
     PYTHONPATH=. python3.13 -m auction_study.study run --out evidence
@@ -171,9 +171,9 @@ def oracle_checks(instances: list[SealedInstance]) -> list[dict[str, Any]]:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "auction-elicitation-protocol/v1",
-        "study": "Deferred Study 23: Auctions and preference discovery",
+        "study": "GNN Research Study 23: Auctions and preference discovery",
         "date": "2026-12-22",
-        "release_boundary": "Local exploratory truthful-query pilot only. No remote writes, publication, merge or deposit. Strategic responses and incentive claims remain deferred.",
+        "release_boundary": "Local exploratory truthful-query pilot only. No remote writes, publication, merge or deposit. Strategic responses and incentive claims remain out of scope.",
         "instance_space": {
             "goods": 3,
             "bidders": 2,
@@ -364,7 +364,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Auctions and preference discovery pilot",
         "",
-        "Local exploratory truthful-query study for Deferred Study 23. No remote write or public release occurred.",
+        "Local exploratory truthful-query study for GNN Research Study 23. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",

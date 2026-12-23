@@ -1,16 +1,16 @@
 {
   "code_files_sha256": {
-    "auction_study/__init__.py": "ec07b9fcd1540b37696947e6ff51f91cfb4c58075c13a9f3e60db64b2fc7292a",
+    "auction_study/__init__.py": "b394d086a990d2e4a2f1500014b7f527f22b98dd71c989604a6e83eea24780a9",
     "auction_study/bayes.py": "0a4bac1523e2a821ffb0ef7ddc724de8b437f1efcd7974f4a46023ddf9313292",
     "auction_study/config.py": "4bd19dead64e304de04ddd5c9dc073dbb8a7a1e32ce38ec8281e566dd48e66c2",
     "auction_study/generator.py": "3b69fd596b1208c543f16ed3ca4f4173ab4cae72083484c2739d214c96f0d444",
     "auction_study/policies.py": "4212e13c63a4f9dfd54ddf62d79c4f63d5942f0064b39a2602663ff519d70a68",
-    "auction_study/study.py": "09d778350b241d012addac00eb634aa5a0f706f3a271f004c31cecadd7f0febd",
-    "run.sh": "e8c04824c612613255c29c34fb77e43d624af29cb9106070c386c6fe627e6eab",
+    "auction_study/study.py": "23dcbb0e6a49bcf4ab6f6a03fd40ed575eae4c4412926f101c4d3b082cc3998d",
+    "run.sh": "ce107e29d89fce4af2755787edb533502e9e60ec0fe78e8e39a59da965446725",
     "tests/test_bayes_policy.py": "c7052da921241fdc9ff7746fb37afa637576a9a55d8a73f24d035a6f99d81102",
     "tests/test_generator.py": "0ab1df0e3ed60e433b7fea716a2da4a09990248e33bd4039bd4275b08684f8cc",
     "tests/test_study.py": "02822d2333b18caae49b19ef6f0a0dc1df881dd4d083576a7435fd20bf49753b",
-    "tools/make_receipt.py": "3fa72072e78cd5240d36539f10e52cf10860a4fb2b190fb6f65b557422d5482e"
+    "tools/make_receipt.py": "abc1ef971aecec7081a87d1318c972130d0fbcfab72c0adfb1090ca67d13259a"
   },
   "data": {
     "families": [
@@ -28,28 +28,27 @@
     },
     "source": "pinned in-code synthetic valuation generators and seeds"
   },
-  "deferred_rank": 23,
   "evidence": {
     "files_sha256": {
       "analysis.json": "3a36c34e277af11b1bc721c88dd46c3407c85eee2e32cabc4843c03d85f06537",
       "instance-results.json": "d76aadd3ec18435777413dc9324c0ab301ee5b8c9d5b77a29da1e5bdc7028e25",
       "oracle-checks.json": "d2406815fd54de926f1d3413da09cbf8fa67e991a9ee4355d9a76b407a914863",
-      "protocol.json": "8b88efa42f9c547897b4ff6357a8257cd42fae9684d37c23d7193b78446aded3",
-      "report.md": "3636cfd33df1e488cbd2c3beeabe7b51cc16ec401ada9d5fba575b10a4253cc8",
+      "protocol.json": "0c9f2259348b2aede30a6decf61078517d143bfdda9d500a0c821515d4207518",
+      "report.md": "8666d31bc83844170668c1cc675d384d5171f3d337e7b557636d928e03f2f847",
       "sample-trace.json": "9d322b2ef035b6da8a23e5f897df9276994c957a6a0a598a3080030c71010ecb"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "af8036fd97b00534d94c8c99f65dcdd402598cf62950152fe84c1ff4a29ee130",
+    "manifest_sha256": "183d746346634f41f27bbfaaef627423cd071da2b23feebb95877c46104041e2",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 6,
       "log": "verification/replay.log",
-      "log_sha256": "1e8e69aa23161915233c7cd7cb828502c070b1b5bbab189b0416033f8098c06e",
+      "log_sha256": "86b1db3bf7d0143c03cd1a2015c871b4e45329af72833c17aeb67f4c6b3cc951",
       "ok": true,
       "replayed_files": 6
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "cea35b56f3e6b429895e21b5901de43f8211a9cd93c162e188e545f8d97514b3"
+    "study_run_log_sha256": "5177f8b0c23b41cc9cf256ccdfd0e9a70dd1cc86efbf5d7f142906e0db626f04"
   },
   "gate_checks": {
     "all_policies_full_revelation_exact": true,
@@ -68,8 +67,8 @@
     "local_matched_query_baselines": true,
     "local_small_allocations_enumerated": true,
     "local_synthetic_gate_satisfied": true,
-    "original_deferred_entry_modified": false,
-    "strategic_response_and_incentive_claims": "deferred"
+    "original_program_entry_modified": false,
+    "strategic_response_and_incentive_claims": "out of scope"
   },
   "python": "3.13.18",
   "release": {
@@ -79,6 +78,7 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
+  "research_rank": 23,
   "results": {
     "additive": {
       "paired": {
@@ -837,7 +837,7 @@
       }
     }
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "test_runs": {
     "Python 3.13.18": {
@@ -853,8 +853,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "72d216fbd19aeb7170f6ebfe905f8b91bd9521a29662d3ff6b7501b4ea81a91b",
-    "verification/replay.log": "1e8e69aa23161915233c7cd7cb828502c070b1b5bbab189b0416033f8098c06e",
-    "verification/study.log": "cea35b56f3e6b429895e21b5901de43f8211a9cd93c162e188e545f8d97514b3",
+    "verification/replay.log": "86b1db3bf7d0143c03cd1a2015c871b4e45329af72833c17aeb67f4c6b3cc951",
+    "verification/study.log": "5177f8b0c23b41cc9cf256ccdfd0e9a70dd1cc86efbf5d7f142906e0db626f04",
     "verification/test-index.csv": "e12ab8ae8bab52cd37c93448cb65d409c4d2bc5998cbbfab997cd7bba265de32"
   },
   "verified_utc": "2026-12-23T00:02:00+00:00"

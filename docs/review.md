@@ -5,7 +5,7 @@
 “How many bundle valuations must a market ask for?” This local pilot compares
 uniform, uncertainty-directed and regret-directed truthful bundle queries on
 small 3-good, 2-bidder instances against an exact welfare oracle. It starts at
-the smallest exchange the Deferred entry names and evaluates additive
+the smallest exchange the GNN research program entry names and evaluates additive
 (in-model) plus complements/substitutes (out-of-model) families.
 
 ## Fixed choices
@@ -62,7 +62,7 @@ oracle cross-check passes on all 192 instances and known hand-computed cases;
 matched-query policies share the same admissible cells and truthful response
 interface.
 
-**Remains deferred:** strategic bidding and incentive compatibility (requires
+**Remains out of scope:** strategic bidding and incentive compatibility (requires
 a separate response model and test); larger goods/bidders and exchange
 networks with substitutes/complements; empirical auction instances; external
 validation. The current values are synthetic and regenerable from seeds, so the
@@ -76,5 +76,5 @@ sealed boundary is an interface control, not a blind holdout.
   intentional for an unseen-family stress test.
 - Local regenerable valuations mean a determined analyst can reconstruct full
   tables; release would need a separate custodian for genuine blinding.
-- No remote, public, merged or archival action; `outputs/Program/Deferred.json`
+- No remote, public, merged or archival action; `outputs/Program/Research.json`
   and earlier receipts are unchanged.

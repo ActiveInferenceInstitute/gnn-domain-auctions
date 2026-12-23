@@ -3,26 +3,26 @@
   "category": "Market design",
   "components": {
     "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
-    "scripts/illustrate.py": "5450fd68205c53cfb71cf2b3b8693a97346ed40bf85227247d1a565e95da0559",
+    "scripts/illustrate.py": "64213774fb323c9c4d50987e1a762a246e394e0fd1a70730b6de9ac6d7546384",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "beb7c8a91a32a52867dcc2ece593470bf151af521e7cef11a5877075b4a08859",
-    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722"
+    "tests/test_publication.py": "9323aaf0dfb2016da9161a1e70bb162d1f789f868ebeaeddbb635697c74277d1"
   },
   "concept_doi": "10.5281/zenodo.25579822",
   "conceptrecid": "25579822",
-  "doi": "10.5281/zenodo.25579823",
-  "doi_status": "10.5281/zenodo.25579823",
-  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-auctions/releases/tag/v2026.12.23",
+  "doi": "10.5281/zenodo.25581516",
+  "doi_status": "10.5281/zenodo.25581516",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-auctions/releases/tag/v2026.12.23.1",
   "heading": "How many bundle valuations must a market ask for?",
   "publication_date": "2026-12-23",
   "release_status": "published",
-  "release_tag": "v2026.12.23",
+  "release_tag": "v2026.12.23.1",
   "studies": [
     "Welfare gap at four queries",
     "Complements surrogate trade-off"
   ],
   "title": "Auctions and preference discovery: how many bundle valuations must a market ask for?",
   "version": "2026.12.23",
-  "zenodo_record_id": "25579823",
-  "zenodo_record_url": "https://zenodo.org/records/25579823"
+  "zenodo_record_id": "25581516",
+  "zenodo_record_url": "https://zenodo.org/records/25581516"
 }
