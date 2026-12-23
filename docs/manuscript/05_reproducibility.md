@@ -35,7 +35,7 @@ and writes the offline edition and receipt.
 : Evidence map from reported claims to local records and scope. {#tbl:evidence-map}
 
 The historical local pilot receipt is `verification.json` (schema
-`gnn-deferred-study-verification/v1`), with its test log, study log, replay log and test index under
+`gnn-research-study-verification/v1`), with its test log, study log, replay log and test index under
 `verification/`. The paper receipt is `paper/receipt.json`; it records page count, figure count,
 offline HTML digest, PDF digest, source revision, release status and evidence manifest digest. The
 tracked manuscript artifacts are `paper/gnn-domain-auctions.pdf` and `.html`.
@@ -49,9 +49,9 @@ evidence registry validates strict numeric claims and figure references against 
 citation and FAIR-data guidance [@smith2016software; @wilkinson2016fair].
 
 This is a public research preprint: the version DOI is
-[10.5281/zenodo.25579823](https://doi.org/10.5281/zenodo.25579823), the concept DOI is
+[10.5281/zenodo.25581516](https://doi.org/10.5281/zenodo.25581516), the concept DOI is
 [10.5281/zenodo.25579822](https://doi.org/10.5281/zenodo.25579822), the source release is
-[v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-auctions/releases/tag/v2026.12.23),
+[v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-auctions/releases/tag/v2026.12.23.1),
 and no peer review is implied. The historical pilot receipt in `verification.json` records the pilot
 state before publication preparation; the current receipt is regenerated from the same committed
 evidence and code during the manuscript build. All findings remain bounded by the synthetic

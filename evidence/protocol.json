@@ -43,7 +43,7 @@
     "truthful_query": "Each query reveals the sealed true valuation of one unrevealed (bidder, bundle) cell.",
     "uncertainty": "maximum posterior predictive standard deviation of bundle value under additive Bayesian linear surrogate"
   },
-  "release_boundary": "Local exploratory truthful-query pilot only. No remote writes, publication, merge or deposit. Strategic responses and incentive claims remain deferred.",
+  "release_boundary": "Local exploratory truthful-query pilot only. No remote writes, publication, merge or deposit. Strategic responses and incentive claims remain out of scope.",
   "schema": "auction-elicitation-protocol/v1",
   "scoring": {
     "fixed_budgets": [
@@ -62,5 +62,5 @@
     "welfare_gap": "oracle welfare minus true welfare of the allocation chosen from posterior means (regret, >= 0)"
   },
   "sealed_boundary": "Policies receive PartialView only; full valuations and oracle live in generator/evaluator. Evidence stores query cells and partial sample traces, not full valuation tables.",
-  "study": "Deferred Study 23: Auctions and preference discovery"
+  "study": "GNN Research Study 23: Auctions and preference discovery"
 }

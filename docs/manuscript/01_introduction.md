@@ -9,7 +9,7 @@ optimizing it.
 
 This paper studies **how many bundle valuations a market must ask for** in small instances where
 an exact oracle can score every policy. It belongs to the Active Inference Institute GNN program's
-Deferred Study series, which turns program proposals into verified local studies with explicit
+GNN Research Study series, which turns program proposals into verified local studies with explicit
 gates, receipts and scope boundaries. Standard combinatorial-auction test suites provide a
 natural reference point for instance structure and benchmark discipline [@auctiontestsuite].
 Here we keep the instance space deliberately small — three goods, two bidders and seven nonempty

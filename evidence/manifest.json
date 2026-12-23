@@ -1,11 +1,11 @@
 {
   "code_files": {
-    "__init__.py": "ec07b9fcd1540b37696947e6ff51f91cfb4c58075c13a9f3e60db64b2fc7292a",
+    "__init__.py": "b394d086a990d2e4a2f1500014b7f527f22b98dd71c989604a6e83eea24780a9",
     "bayes.py": "0a4bac1523e2a821ffb0ef7ddc724de8b437f1efcd7974f4a46023ddf9313292",
     "config.py": "4bd19dead64e304de04ddd5c9dc073dbb8a7a1e32ce38ec8281e566dd48e66c2",
     "generator.py": "3b69fd596b1208c543f16ed3ca4f4173ab4cae72083484c2739d214c96f0d444",
     "policies.py": "4212e13c63a4f9dfd54ddf62d79c4f63d5942f0064b39a2602663ff519d70a68",
-    "study.py": "09d778350b241d012addac00eb634aa5a0f706f3a271f004c31cecadd7f0febd"
+    "study.py": "23dcbb0e6a49bcf4ab6f6a03fd40ed575eae4c4412926f101c4d3b082cc3998d"
   },
   "created_by": "auction_study.study",
   "evidence_files": {
@@ -22,12 +22,12 @@
       "sha256": "d2406815fd54de926f1d3413da09cbf8fa67e991a9ee4355d9a76b407a914863"
     },
     "protocol.json": {
-      "bytes": 2947,
-      "sha256": "8b88efa42f9c547897b4ff6357a8257cd42fae9684d37c23d7193b78446aded3"
+      "bytes": 2955,
+      "sha256": "0c9f2259348b2aede30a6decf61078517d143bfdda9d500a0c821515d4207518"
     },
     "report.md": {
-      "bytes": 4862,
-      "sha256": "3636cfd33df1e488cbd2c3beeabe7b51cc16ec401ada9d5fba575b10a4253cc8"
+      "bytes": 4866,
+      "sha256": "8666d31bc83844170668c1cc675d384d5171f3d337e7b557636d928e03f2f847"
     },
     "sample-trace.json": {
       "bytes": 2276,

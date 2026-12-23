@@ -83,10 +83,10 @@ def main() -> None:
             code_files[f"{folder}/{path.name}"] = sha(path)
     code_files["run.sh"] = sha(ROOT / "run.sh")
     verification = {
-        "schema": "gnn-deferred-study-verification/v1",
+        "schema": "gnn-research-study-verification/v1",
         "name": ROOT.name,
         "id": "23",
-        "deferred_rank": 23,
+        "research_rank": 23,
         "stage": "exploratory-local-pilot",
         "verified_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "python": "3.13.18",
@@ -142,8 +142,8 @@ def main() -> None:
             "local_independent_oracle_cross_check": True,
             "local_matched_query_baselines": True,
             "local_synthetic_gate_satisfied": True,
-            "strategic_response_and_incentive_claims": "deferred",
-            "original_deferred_entry_modified": False,
+            "strategic_response_and_incentive_claims": "out_of_scope",
+            "original_program_entry_modified": False,
         },
         "release": {
             "state": "local exploratory candidate, unreleased",

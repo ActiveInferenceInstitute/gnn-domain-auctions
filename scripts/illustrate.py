@@ -93,7 +93,7 @@ def cover(a):
         f"95% CI [{chk['ci95_low']:+.2f}, {chk['ci95_high']:+.2f}]", fc="#fff1e8", ec=ORANGE, fs=9.6)
     box(ax, 0.0, 0.10, 0.48, 0.38, "GATE\n192 instances\noracle matches 192/192", fs=9.0)
     box(ax, 0.52, 0.10, 0.48, 0.38, "SCOPE\ntruthful queries only\nsynthetic valuations", fs=9.0)
-    fig.text(0.04, 0.025, "Deferred Study 23 - exact-oracle truthful-query pilot; no incentive-compatibility or empirical auction claim.",
+    fig.text(0.04, 0.025, "GNN Research Study 23 - exact-oracle truthful-query pilot; no incentive-compatibility or empirical auction claim.",
              fontsize=8.5, color=GREY)
     fig.savefig(FIG / "cover.png", dpi=150, facecolor="white")
     plt.close(fig)

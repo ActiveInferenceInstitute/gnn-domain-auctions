@@ -1,6 +1,6 @@
 # Auctions and preference discovery pilot
 
-Local exploratory truthful-query study for Deferred Study 23. No remote write or public release occurred.
+Local exploratory truthful-query study for GNN Research Study 23. No remote write or public release occurred.
 
 ## Gate checks
 
