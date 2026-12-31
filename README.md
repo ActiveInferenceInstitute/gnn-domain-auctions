@@ -51,3 +51,14 @@ valuation tables are locally regenerable from published seeds; the sealed interf
 interface control, not a blind custodian. The additive Bayesian surrogate is deliberately
 misspecified for complements and substitutes, making that trade-off visible. See `docs/review.md`
 and `docs/claims.md`.
+
+### Replay after the pilot gate correction
+
+The published manifest and original source hashes describe the released study.
+`replay.json` binds that manifest to the current study source. Run `sh run.sh
+evidence` to verify both sets of bindings. Run `sh run.sh verify` to regenerate
+and compare all six evidence files byte for byte.
+
+To reproduce the receipt, run `python -m auction_study.study run --out
+NEW_DIRECTORY`. Use the regenerated manifest's `code_files` and the SHA-256
+of the published `evidence/manifest.json` after confirming all six outputs match.

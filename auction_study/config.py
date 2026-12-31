@@ -12,7 +12,7 @@ INSTANCES_PER_FAMILY = 64
 SEED_BASE = {"additive": 1000, "complements": 2000, "substitutes": 3000}
 POLICIES = ("random", "uncertainty", "regret")
 
-# Fixed tolerance: smaller of 2% of oracle welfare or one unit.
+# Fixed tolerance: larger of 2% of oracle welfare or one unit.
 TOLERANCE_FRACTION = 0.02
 TOLERANCE_MIN_ABS = 1.0
 FIXED_BUDGETS = (0, 2, 4, 6, 8, 10, 12, 14)
