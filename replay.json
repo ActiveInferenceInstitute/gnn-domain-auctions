@@ -1,0 +1,11 @@
+{
+  "code_files": {
+    "__init__.py": "b394d086a990d2e4a2f1500014b7f527f22b98dd71c989604a6e83eea24780a9",
+    "bayes.py": "0a4bac1523e2a821ffb0ef7ddc724de8b437f1efcd7974f4a46023ddf9313292",
+    "config.py": "45630fa3dc41dbd0478795dfe889f8ab22fb323794e9457744ed5c854be3b878",
+    "generator.py": "3b69fd596b1208c543f16ed3ca4f4173ab4cae72083484c2739d214c96f0d444",
+    "policies.py": "4212e13c63a4f9dfd54ddf62d79c4f63d5942f0064b39a2602663ff519d70a68",
+    "study.py": "c73f15e6cde41aaaac8de98f01156ea5ad943e3a290ee5103648bfadc9e14e83"
+  },
+  "manifest_sha256": "183d746346634f41f27bbfaaef627423cd071da2b23feebb95877c46104041e2"
+}

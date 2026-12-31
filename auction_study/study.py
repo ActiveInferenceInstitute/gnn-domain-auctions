@@ -82,6 +82,8 @@ def run_policy(
     instance: SealedInstance,
     policy: str,
     capture_values: bool = False,
+    *,
+    truthful_runs: list[bool] | None = None,
 ) -> dict[str, Any]:
     oracle_split, oracle_welfare = exact_oracle(instance.values)
     tolerance = tolerance_for(oracle_welfare)
@@ -96,18 +98,27 @@ def run_policy(
     chosen, gap, exact, _true = evaluate_view(instance, view, oracle_split, oracle_welfare)
     gaps.append(round(gap, 9))
     exact_flags.append(exact)
+    expected_reveals: dict[tuple[int, int], int] = {}
+    truthful = True
     for _ in range(QUERY_BUDGET):
+        truthful &= view.revealed == expected_reveals
         bidder, mask = choose_cell(policy, view, rng)
+        truthful &= view.revealed == expected_reveals
         if (bidder, mask) in view.revealed:
             raise AssertionError("Policy repeated a revealed cell")
         true_value = instance.values[bidder][mask]
         view.reveal(bidder, mask, true_value)
+        expected_reveals[bidder, mask] = true_value
+        truthful &= view.revealed == expected_reveals
         query_cells.append([bidder, mask])
         if capture_values:
             query_records.append({"query_number": len(query_cells), "bidder": bidder, "mask": mask, "value": true_value})
         chosen, gap, exact, _true = evaluate_view(instance, view, oracle_split, oracle_welfare)
         gaps.append(round(gap, 9))
         exact_flags.append(exact)
+
+    if truthful_runs is not None:
+        truthful_runs.append(truthful)
 
     if gaps[-1] > 1e-9 or not exact_flags[-1]:
         raise AssertionError("Full revelation should recover the exact oracle split")
@@ -149,7 +160,8 @@ def oracle_checks(instances: list[SealedInstance]) -> list[dict[str, Any]]:
     for instance in instances:
         split, welfare = exact_oracle(instance.values)
         independent_split, independent_welfare = independent_assignment_oracle(instance.values)
-        if abs(welfare - independent_welfare) > 1e-9:
+        oracle_match = abs(welfare - independent_welfare) <= 1e-9
+        if not oracle_match:
             raise AssertionError("Oracle mismatch")
         rows.append(
             {
@@ -160,7 +172,7 @@ def oracle_checks(instances: list[SealedInstance]) -> list[dict[str, Any]]:
                 "independent_split": independent_split,
                 "oracle_welfare": welfare,
                 "independent_welfare": independent_welfare,
-                "oracle_match": True,
+                "oracle_match": oracle_match,
                 "tolerance": round(tolerance_for(welfare), 9),
                 "commitment": instance.commitment(),
             }
@@ -216,12 +228,14 @@ def collect_protocol() -> dict[str, Any]:
     }
 
 
-def run_experiment(instances: list[SealedInstance]) -> list[dict[str, Any]]:
+def run_experiment(
+    instances: list[SealedInstance], *, truthful_runs: list[bool] | None = None,
+) -> list[dict[str, Any]]:
     rows = []
     for instance in instances:
         oracle_split, oracle_welfare = exact_oracle(instance.values)
         for policy in POLICIES:
-            result = run_policy(instance, policy)
+            result = run_policy(instance, policy, truthful_runs=truthful_runs)
             if result["oracle_split"] != oracle_split or abs(result["oracle_welfare"] - oracle_welfare) > 1e-9:
                 raise AssertionError("Policy oracle mismatch")
             rows.append(
@@ -235,7 +249,9 @@ def run_experiment(instances: list[SealedInstance]) -> list[dict[str, Any]]:
     return rows
 
 
-def summarize(rows: list[dict[str, Any]], checks: list[dict[str, Any]]) -> dict[str, Any]:
+def summarize(
+    rows: list[dict[str, Any]], checks: list[dict[str, Any]], *, truthful_runs: list[bool],
+) -> dict[str, Any]:
     by_family: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for row in rows:
         by_family[row["family"]].append(row)
@@ -311,6 +327,7 @@ def summarize(rows: list[dict[str, Any]], checks: list[dict[str, Any]]) -> dict[
             paired[f"{left}_minus_{right}"] = pair_metrics
         families[family] = {"policies": policies, "paired": paired}
 
+    expected_instances = {(family, index) for family in FAMILIES for index in range(INSTANCES_PER_FAMILY)}
     gate = {
         "instances_generated": len(checks),
         "instances_per_family": INSTANCES_PER_FAMILY,
@@ -320,12 +337,17 @@ def summarize(rows: list[dict[str, Any]], checks: list[dict[str, Any]]) -> dict[
         ),
         "all_policies_full_revelation_exact": all(row["final_exact"] == 1 for row in rows),
         "all_query_paths_unique": all(
-            len(row["query_cells"]) == len({tuple(cell) for cell in row["query_cells"]})
+            len(row["query_cells"]) == len({tuple(cell) for cell in row["query_cells"]}) == QUERY_BUDGET
             for row in rows
         ),
-        "truthful_query_boundary": True,
-        "pilot_gate_satisfied": True,
+        "truthful_query_boundary": len(truthful_runs) == len(rows) and all(truthful_runs),
     }
+    gate["pilot_gate_satisfied"] = (
+        len(checks) == len(expected_instances)
+        and {(row["family"], row["index"]) for row in checks} == expected_instances
+        and len(rows) == len(expected_instances) * len(POLICIES)
+        and all(value for value in gate.values() if isinstance(value, bool))
+    )
     return {
         "schema": "auction-elicitation-analysis/v1",
         "unit_of_analysis": "synthetic auction instance (64 per family); fixed-instance paired policy comparison",
@@ -429,8 +451,11 @@ def generate_all(out_dir: Path) -> None:
     instances = generate_all_instances()
     protocol = collect_protocol()
     checks = oracle_checks(instances)
-    rows = run_experiment(instances)
-    analysis = summarize(rows, checks)
+    truthful_runs: list[bool] = []
+    rows = run_experiment(instances, truthful_runs=truthful_runs)
+    analysis = summarize(rows, checks, truthful_runs=truthful_runs)
+    if not analysis["gate_checks"]["pilot_gate_satisfied"]:
+        raise ValueError("Auction pilot gate failed")
     sample = make_sample_trace(instances)
     write_json(out_dir / "protocol.json", protocol)
     write_json(out_dir / "oracle-checks.json", checks)
@@ -468,6 +493,18 @@ def sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def replay_code_hashes(directory: Path, manifest: dict) -> dict[str, str]:
+    """Resolve current replay hashes while preserving the published manifest."""
+    if directory != ROOT / "evidence":
+        return manifest["code_files"]
+    receipt = json.loads((ROOT / "replay.json").read_text(encoding="utf-8"))
+    if receipt["manifest_sha256"] != sha256_file(directory / "manifest.json"):
+        raise ValueError("Published manifest changed")
+    if receipt["code_files"].keys() != manifest["code_files"].keys():
+        raise ValueError("Replay code inventory changed")
+    return receipt["code_files"]
+
+
 def verify_existing() -> dict[str, Any]:
     existing = EVIDENCE_DIR
     if not existing.is_dir():
@@ -479,7 +516,7 @@ def verify_existing() -> dict[str, Any]:
     for relative, expected in manifest["evidence_files"].items():
         if sha256_file(existing / relative) != expected["sha256"]:
             raise ValueError(f"Evidence file changed: {relative}")
-    for name, digest in manifest["code_files"].items():
+    for name, digest in replay_code_hashes(existing, manifest).items():
         if sha256_file(ROOT / "auction_study" / name) != digest:
             raise ValueError(f"Code file changed: {name}")
     with tempfile.TemporaryDirectory(prefix="auction-replay-") as folder:

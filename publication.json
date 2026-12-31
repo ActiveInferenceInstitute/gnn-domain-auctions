@@ -7,7 +7,7 @@
   "alt": "Graphical abstract. Three indivisible goods, two bidders and seven nonempty bundles per bidder define an exact-oracle truthful-query auction pilot across additive, complements and substitutes valuation families (64 instances per family, 192 total). At four truthful bundle queries, uncertainty-directed elicitation reduces mean welfare gap versus random in every family (additive 2.016 vs 7.781; complements 7.266 vs 21.750; substitutes 4.578 vs 8.328). Under complements, one-step regret is worse than uncertainty at four queries (14.312 vs 7.266). All 192 instances match an independent 27-assignment oracle and full revelation recovers the exact split. Truthful queries only; no incentive claim.",
   "category": "Market design",
   "components": {
-    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
+    "scripts/check_evidence.py": "7eaa57e94ed7fff6705c6ee0c93a4138fab0b02ed23595b367c81de1fe55c2ef",
     "scripts/illustrate.py": "64213774fb323c9c4d50987e1a762a246e394e0fd1a70730b6de9ac6d7546384",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "beb7c8a91a32a52867dcc2ece593470bf151af521e7cef11a5877075b4a08859",
